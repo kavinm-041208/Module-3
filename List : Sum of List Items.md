@@ -16,5 +16,8 @@ print("Sum of all elements:", total)
 ~~~
 
 ## Output
+~~~
+Sum of all elements: 150
+~~~
 
 ## Result
