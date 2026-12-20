@@ -21,3 +21,4 @@ Sum of all elements: 150
 ~~~
 
 ## Result
+The program successfully calculates the sum of all elements in the list as 150.
