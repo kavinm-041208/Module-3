@@ -18,5 +18,9 @@ print(8 in x)
 ~~~
 
 ## Output
+~~~
+True
+True
+~~~
 
 ## Result
