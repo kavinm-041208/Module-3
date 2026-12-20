@@ -37,3 +37,4 @@ Result: pyhon
 
 
 ## Result
+The program successfully removes the character at the specified index from the given string.
