@@ -29,5 +29,11 @@ print("Result:", remove(s))
 ~~~
 
 ## Output
+~~~
+Enter a string: python
+Enter the index: 2
+Result: pyhon
+~~~
+
 
 ## Result
