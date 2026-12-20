@@ -25,5 +25,8 @@ else:
 ~~~
 
 ## Output
+~~~
+The string is not a palindrome
+~~~
 
 ## Result
