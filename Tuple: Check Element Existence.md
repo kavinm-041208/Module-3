@@ -24,3 +24,5 @@ True
 ~~~
 
 ## Result
+
+The program successfully checks whether the elements 'n' and 8 exist in the given tuple. Both elements are present.
