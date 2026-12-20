@@ -30,3 +30,4 @@ The string is not a palindrome
 ~~~
 
 ## Result
+The program successfully checks whether the given string is a palindrome or not. The string "google" is not a palindrome
